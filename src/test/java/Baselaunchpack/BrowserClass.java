@@ -5,12 +5,14 @@ import java.util.Properties;
 
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.edge.EdgeDriver;
+import org.openqa.selenium.edge.EdgeOptions;
 import org.testng.annotations.AfterClass;
 import org.testng.annotations.BeforeClass;
 
 public class BrowserClass {
 	
 	public static WebDriver driver;
+
 	public static Properties obj;
 	@BeforeClass
 	public void launchbro() throws IOException, InterruptedException {
@@ -19,7 +21,12 @@ public class BrowserClass {
 		
 		
 		System.setProperty("webdriver.edge.driver", "C:\\Users\\rekri\\Downloads\\Ornghrm\\Browser\\msedgedriver.exe");
-		driver = new EdgeDriver();
+		EdgeOptions options = new EdgeOptions();
+		options.addArguments("--headless=new");
+		options.addArguments("--disable-gpu");
+		options.addArguments("--no-sandbox");
+		options.addArguments("--disable-dev-shm-usage");
+		driver = new EdgeDriver(options);
 		driver.manage().window().maximize();
 		Thread.sleep(2000);
 //
