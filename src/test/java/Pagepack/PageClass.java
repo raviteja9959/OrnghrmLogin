@@ -46,11 +46,6 @@ public class PageClass {
 	  
 	  UtilityClass u = new UtilityClass();
 	  
-
-	  
-	  String URL = u.property("URLO");
-	  driver.get(URL);
-	  
 	  
 	  
 	  

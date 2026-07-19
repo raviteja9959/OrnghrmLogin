@@ -25,7 +25,8 @@ public class TestcaseClass extends BrowserClass{
 		PageClass h = new PageClass(driver);
 		try {
 			h.Logintesto(Username, Password);
-		} catch (InterruptedException | IOException e) {
+		}
+		catch (InterruptedException | IOException e) {
 			// TODO Auto-generated catch block
 			e.printStackTrace();
 		}
